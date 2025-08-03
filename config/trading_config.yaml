@@ -1,0 +1,25 @@
+api_timeout: 30
+atr_multiplier: 2.0
+backtest_end_date: '2024-01-01'
+backtest_start_date: '2023-01-01'
+data_cache_duration: 300
+entry_timeframe: 1h
+google_sheets_credentials: credentials.json
+log_level: INFO
+max_daily_loss: 0.06
+max_drawdown: 0.15
+max_retries: 3
+risk_per_trade: 0.02
+risk_reward_ratios:
+- 2.0
+- 3.0
+sma_fast: 30
+sma_medium: 45
+sma_slow: 60
+symbols:
+- BTCUSDT
+- ETHUSDT
+- BNBUSDT
+telegram_bot_token: ''
+telegram_chat_id: ''
+trend_timeframe: 4h

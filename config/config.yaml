@@ -1,0 +1,55 @@
+# SMA Divergence Trading System Configuration
+
+# Trading Configuration
+trading:
+  # Cryptocurrency pairs to monitor
+  symbols:
+    - "BTCUSDT"
+    - "ETHUSDT" 
+    - "BNBUSDT"
+    - "ADAUSDT"
+  
+  # SMA periods for trend analysis
+  sma_periods:
+    fast: 30
+    medium: 45
+    slow: 60
+  
+  # Timeframes
+  timeframes:
+    trend: "4h"      # Larger timeframe for trend identification
+    entry: "1h"      # Smaller timeframe for entry signals
+  
+# Risk Management
+risk_management:
+  risk_per_trade: 0.02        # 2% risk per trade
+  max_daily_loss: 0.06        # 6% maximum daily loss
+  max_drawdown: 0.15          # 15% maximum drawdown
+  atr_multiplier: 2.0         # ATR multiplier for stop loss
+  risk_reward_ratios:         # Take profit levels
+    - 2.0
+    - 3.0
+
+# External Services
+external_services:
+  # Google Sheets configuration
+  google_sheets:
+    credentials_file: "credentials/google_sheets_credentials.json"
+    spreadsheet_id: ""  # To be configured by user
+    
+  # Telegram configuration  
+  telegram:
+    bot_token: ""     # To be configured by user
+    chat_id: ""       # To be configured by user
+
+# Backtesting
+backtesting:
+  start_date: "2023-01-01"
+  end_date: "2024-01-01"
+  
+# System Settings
+system:
+  log_level: "INFO"
+  data_cache_duration: 300    # 5 minutes in seconds
+  api_retry_attempts: 3
+  api_retry_delay: 1.0        # seconds

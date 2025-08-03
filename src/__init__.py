@@ -1,0 +1,1 @@
+# SMA Divergence Trading System
